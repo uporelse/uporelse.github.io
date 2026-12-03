@@ -7,7 +7,7 @@ nav a{font-weight:600}a{color:var(--accent)}h1{line-height:1.2}h2{margin-top:2em
 footer{color:var(--muted);font-size:14px;text-align:center;padding:24px}</style></head><body>
 <nav><a href="index.html">Up or Else</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
 <main><h1>Privacy Policy</h1>
-<p><em>Last updated: November 23, 2026</em></p>
+<p><em>Last updated: December 3, 2026</em></p>
 <p>Up or Else ("the app", "we") is an iPhone alarm app. This policy explains what data the app handles. In short: <strong>your alarms, wake-up data, sleep data and sound clips stay on your iPhone. Wake Partners is the one exception: it is off until you turn it on, and what it sends is listed under "Wake Partners" below. With it off, we run no server that receives your data. The only things that leave the device are your App Store subscription status (RevenueCat), anonymous usage statistics (TelemetryDeck) that you can turn off, and, only if you turn on the weather, either an approximate location or the city you typed, sent to Apple to get the forecast.</strong></p>
 <h2>Summary</h2>
 <ul>
@@ -42,7 +42,7 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:24px}</style>
 <li><strong>Add a countdown to Calendar (no permission):</strong> this opens Apple's own new-event screen with the countdown's name and day filled in. You decide whether to save it; the app does not get access to your calendar this way.</li>
 <li><strong>Photos (add only):</strong> only if you choose <strong>Save Image</strong> in the share sheet while sharing a streak or sleep card. iOS saves the picture; the app cannot see your photo library.</li>
 <li><strong>Approximate location or a typed city (optional, weather):</strong> see "Weather and location" below.</li>
-<li><strong>Reading aloud (no permission):</strong> if you tap "Hear your morning", your iPhone's own voice reads the weather, your first calendar event and today's to-dos that the app already shows. This happens on the device; nothing is recorded or sent.</li>
+<li><strong>Reading aloud (no permission):</strong> if you tap "Hear your morning" (or turn on reading it automatically after your alarm), your iPhone's own voice reads the weather, your first calendar event, today's to-dos and, if you use Wake Partners, today's wake duel result, all of which the app already shows. This happens on the device; nothing is recorded or sent.</li>
 <li><strong>Siri &amp; Shortcuts:</strong> voice requests are handled by Apple; the app only receives the resulting action (for example, "set an alarm for 7:00").</li>
 </ul>
 <h2>Sleep tracker and microphone</h2>
@@ -75,9 +75,9 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:24px}</style>
 <li>when you finished a wake-up mission;</li>
 <li>a notification address for your iPhone (an Expo push token), so that you can be told about your partners.</li>
 </ul>
-<p>Your partners can see your name, whether you finished today's mission and how many seconds it took, and the week's score. They never see your alarm labels, missions, sounds, sleep data or location, and none of those are sent.</p>
+<p>Your partners can see your name, whether you finished today's mission and how many seconds it took, and your duel results with them (the week's and the month's score and any win streak). They never see your alarm labels, missions, sounds, sleep data or location, and none of those are sent.</p>
 <p>A notification to your partners is also sent if your iPhone is offline when you finish, because the server cannot see that you are up.</p>
-<p><strong>Turn off and delete my partner data</strong> in the Wake Partners screen, or <strong>Settings → Delete local data</strong>, deletes everything the server holds for your iPhone straight away. Ring times older than 21 days are deleted automatically, and so is all data for an iPhone that has not opened the feature for 180 days.</p>
+<p><strong>Turn off and delete my partner data</strong> in the Wake Partners screen, or <strong>Settings → Delete local data</strong>, deletes everything the server holds for your iPhone straight away. Ring times older than 50 days are deleted automatically (the monthly duel score and win streaks need the last few weeks), and so is all data for an iPhone that has not opened the feature for 180 days.</p>
 <h2>Weather and location</h2>
 <p>Weather is <strong>off until you turn it on</strong> (Settings → Morning card → Weather). When it is on, today's weather is shown on the alarm (ring) screen and on the Morning card after you stop your alarm. You choose where the forecast is for in <strong>Settings → Weather</strong>:</p>
 <ul>
@@ -120,7 +120,7 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:24px}</style>
 <h2>How long data is kept</h2>
 <ul>
 <li><strong>On your iPhone:</strong> until you delete it (<strong>Settings → Delete local data</strong>) or delete the app. Sleep tracker nights are limited to your last 60 nights; sound clips are deleted automatically after 7 days.</li>
-<li><strong>Wake Partners on our server:</strong> until you turn it off or delete local data; ring times for 21 days at most; everything after 180 days without use.</li>
+<li><strong>Wake Partners on our server:</strong> until you turn it off or delete local data; ring times for 50 days at most; everything after 180 days without use.</li>
 <li><strong>Usage statistics at TelemetryDeck:</strong> kept under TelemetryDeck's own retention rules (see its privacy policy).</li>
 <li><strong>Subscription records at RevenueCat:</strong> kept for as long as needed to provide and restore your subscription.</li>
 </ul>
